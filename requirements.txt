@@ -1,5 +1,15 @@
-bitstring>=3.1.9
-bitarray>=2.3.5
-Twisted>=21.7.0
-dmr_utils3>=0.1.29
-configparser>=5.2.0
+# Core runtime dependencies for the HBlink3 routing applications
+# (hblink.py, bridge.py, bridge_all.py).
+#
+# The networking core uses Python's stdlib asyncio -- no Twisted required.
+#
+# Removed in the 2026 cleanup:
+#   configparser  -- part of the Python 3 standard library; the pin was a no-op
+#   bitstring     -- only used by the optional voice utilities (mk_voice.py)
+#   Twisted       -- replaced by asyncio; only the legacy, unmigrated voice
+#                    utilities (playback.py, play_ambe.py) still import it
+#
+# Floors are conservative; the versions these were last tested against are noted.
+bitarray>=2.0.0      # tested: 3.8.1
+dmr_utils3>=0.1.31   # tested: 0.1.31
+ijson>=3.2           # streaming JSON parse for filtered subscriber downloads

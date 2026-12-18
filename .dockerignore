@@ -1,8 +1,9 @@
-.git
-.github
-.gitignore
-.dockerignore
-__pycache__
-*.pyc
-*.pyo
-*.pyd
+**
+!entrypoint
+!requirements.txt
+!docker-constraints.txt
+!bridge.py
+!hblink.py
+!config.py
+!log.py
+!const.py
